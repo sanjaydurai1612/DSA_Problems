@@ -1,4 +1,3 @@
-#include <iostream>
 #include <vector>
 #include <queue>
 #include <algorithm>
@@ -9,7 +8,6 @@ using namespace std;
 class Solution {
 public:
     vector<vector<int>> kSmallestPairs(vector<int>& nums1, vector<int>& nums2, int k) {
-       
       vector<vector<int>> ans;
 
       if(nums1.empty() || nums2.empty() || k <= 0){
